@@ -1,0 +1,19 @@
+{
+  "name": "rea-remake-anything",
+  "version": "0.1.0",
+  "description": "REA remake core engine — analyze ANYTHING: file type detection, string/secret/entropy extraction, PE and ELF headers. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "keywords": ["reverse-engineering", "analysis", "security", "forensics", "rea"]
+}
